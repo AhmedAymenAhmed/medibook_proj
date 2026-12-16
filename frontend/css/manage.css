@@ -1,0 +1,171 @@
+/* Manage Doctors (CRUD against /api/doctors) */
+
+main {
+  display: grid;
+  gap: 28px;
+  padding-top: 28px
+}
+
+main > h2 {
+  font-size: 40px
+}
+
+main > p {
+  margin-top: -18px;
+  color: var(--muted)
+}
+
+section {
+  padding: 26px 30px;
+  border-radius: var(--r);
+  background: var(--surface);
+  box-shadow: var(--shadow)
+}
+
+section > h2 {
+  margin-bottom: 18px;
+  font: 700 22px var(--sans)
+}
+
+#doctor-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px 22px;
+  align-items: end
+}
+
+#doctor-form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--ink)
+}
+
+#doctor-form input:not([type=checkbox]),
+#doctor-form select {
+  width: 100%
+}
+
+#doctor-form fieldset {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  height: 50px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px
+}
+
+#doctor-form legend {
+  padding: 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink)
+}
+
+#doctor-form fieldset label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-weight: 500
+}
+
+#photo-preview {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 12px
+}
+
+.photo-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: end
+}
+
+.form-actions {
+  grid-column: 1/-1;
+  display: flex;
+  gap: 12px;
+  align-items: center
+}
+
+#cancel-btn {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line)
+}
+
+#form-message {
+  font-weight: 500
+}
+
+#form-message[data-state=ok] {
+  color: var(--success)
+}
+
+#form-message[data-state=error] {
+  color: var(--danger)
+}
+
+.table-wrap {
+  overflow-x: auto
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse
+}
+
+th, td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--line)
+}
+
+th {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--muted)
+}
+
+td img {
+  border-radius: 50%;
+  object-fit: cover
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  white-space: nowrap
+}
+
+.row-actions button {
+  height: 34px;
+  padding: 0 16px;
+  font-size: 13px
+}
+
+.row-actions .danger {
+  background: transparent;
+  border: 1px solid var(--danger);
+  color: var(--danger)
+}
+
+@media (max-width: 900px) {
+  #doctor-form { grid-template-columns: 1fr 1fr }
+  header { padding: 0 20px }
+  main { padding: 0 20px 48px }
+}
+
+@media (max-width: 560px) {
+  #doctor-form { grid-template-columns: 1fr }
+}
+
+body main > h2,
+body main > p:first-of-type {
+  background: none
+}

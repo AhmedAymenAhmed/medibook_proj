@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Profile | MediBook</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/profile.css">
+    <script src="../Javascript/main.js" defer></script>
+  <script src="../Javascript/pages.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>MediBook</h1>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a> |
+    <a href="find-doctor.html">Find a Doctor</a> |
+    <a href="index.html#specialties">Specialties</a> |
+    <a href="index.html#about">About Us</a> |
+    <a href="index.html#contact">Contact</a> |
+    <a href="login-register.html">Login / Sign Up</a>
+  </nav>
+  <hr>
+</header>
+<main>
+
+<section id="doctor-profile">
+  <h2>Doctor Profile</h2>
+  <img id="doctor-photo" alt="Doctor photo" width="240">
+  <h2><span id="doctor-name">Loading…</span> <small>Verified</small></h2>
+  <p id="doctor-details">Loading doctor information…</p>
+  <p id="doctor-education"></p>
+  <p><strong id="doctor-fee"></strong> / Consultation</p>
+  <p><a href="#booking">Book an Appointment</a> | <a href="#">Save Doctor</a> | <a href="#">Share</a></p>
+</section>
+<section>
+  <h2>About the Doctor</h2>
+  <p id="doctor-about"></p>
+</section>
+<section>
+  <h2>Hospital Information</h2>
+  <img src="../assets/medical/alexandria_medical_center.jpg" alt="Alexandria Medical Center" width="360">
+  <h3>Alexandria Medical Center</h3>
+  <p>123 Medical Street, Alexandria, Egypt</p><p>Saturday – Thursday: 8:00 AM – 8:00 PM</p><p>+20 123 456 7890</p>
+</section>
+<section id="booking">
+  <h2 id="booking-title">Book an Appointment</h2>
+  <form id="booking-form">
+    <label>Your Name <input type="text" name="patientName" autocomplete="name" minlength="3" required></label>
+    <label>Your Email <input type="email" name="patientEmail" autocomplete="email" required></label>
+    <label>Phone Number <input type="tel" name="patientPhone" autocomplete="tel"></label>
+    <label>Select Date <input type="date" name="date" required></label>
+    <fieldset><legend>Available Time Slots</legend>
+      <label><input type="radio" name="time" value="09:00" required> 09:00 AM</label><br>
+      <label><input type="radio" name="time" value="10:30"> 10:30 AM</label><br>
+      <label><input type="radio" name="time" value="12:00"> 12:00 PM</label><br>
+      <label><input type="radio" name="time" value="14:00"> 02:00 PM</label><br>
+      <label><input type="radio" name="time" value="16:30"> 04:30 PM</label><br>
+      <label><input type="radio" name="time" value="18:00"> 06:00 PM</label>
+    </fieldset>
+    <p>Consultation Fee: <strong id="booking-fee">—</strong></p>
+    <button type="submit">Confirm Appointment</button>
+  </form>
+  <p id="booking-message" role="status"></p>
+  <p>Secure and Private Booking</p>
+</section>
+<section>
+  <h2>Patient Reviews</h2>
+  <blockquote>“Excellent doctor! Very professional and caring.” — Sarah Ahmed</blockquote>
+  <blockquote>“The best doctor in Alexandria.” — Mohamed Ali</blockquote>
+  <blockquote>“Very kind and helpful. The appointment was smooth and easy.” — Fatma Hassan</blockquote>
+</section>
+
+</main>
+<footer id="contact">
+  <hr>
+  <h2>MediBook</h2>
+  <p>Better Healthcare. A Healthier You.</p>
+  <h3>Quick Links</h3>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="find-doctor.html">Find a Doctor</a></li>
+    <li><a href="manage.html">Manage Doctors</a></li>
+    <li><a href="login-register.html">Login / Register</a></li>
+  </ul>
+  <h3>Contact Us</h3>
+  <p>123 Health Street, Alexandria, Egypt</p>
+  <p>+20 123 456 7890</p>
+  <p>info@medibook.com</p>
+  <small>© 2026 MediBook. All rights reserved.</small>
+</footer>
+</body>
+</html>

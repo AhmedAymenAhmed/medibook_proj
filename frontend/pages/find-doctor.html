@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find a Doctor | MediBook</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/find.css">
+  <script src="../Javascript/main.js" defer></script>
+  <script src="../Javascript/pages.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>MediBook</h1>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a> |
+    <a href="find-doctor.html">Find a Doctor</a> |
+    <a href="index.html#specialties">Specialties</a> |
+    <a href="index.html#about">About Us</a> |
+    <a href="index.html#contact">Contact</a> |
+    <a href="login-register.html">Login / Sign Up</a>
+  </nav>
+  <hr>
+</header>
+<main>
+
+<h2>Find the Right Doctor for You</h2>
+<p>Explore experienced doctors and choose the best specialist for your healthcare needs.</p>
+<form id="search-form" action="find-doctor.html" method="get">
+  <label>Search by doctor name <input type="search" name="doctor"></label>
+  <label>Medical specialty <select name="specialty"><option>All specialties</option><option>Cardiology</option><option>Dermatology</option><option>Pediatrics</option><option>Orthopedics</option><option>Neurology</option><option>Ophthalmology</option></select></label>
+  <label>Location <input type="text" name="location" placeholder="City or area"></label>
+  <button type="submit">Search</button>
+</form>
+<div>
+  <aside>
+    <h2>Filters</h2>
+    <form id="filters-form">
+      <fieldset><legend>Specialty</legend>
+        <label><input type="checkbox" name="specialty" value="Cardiology"> Cardiology</label><br>
+        <label><input type="checkbox" name="specialty" value="Dentistry"> Dentistry</label><br>
+        <label><input type="checkbox" name="specialty" value="Dermatology"> Dermatology</label><br>
+        <label><input type="checkbox" name="specialty" value="Pediatrics"> Pediatrics</label><br>
+        <label><input type="checkbox" name="specialty" value="Orthopedics"> Orthopedics</label>
+      </fieldset>
+      <fieldset><legend>Gender</legend><label><input type="radio" name="gender" value="male"> Male</label><br><label><input type="radio" name="gender" value="female"> Female</label></fieldset>
+      <fieldset><legend>Experience</legend><label><input type="checkbox" name="experience" value="1-5"> 1–5 years</label><br><label><input type="checkbox" name="experience" value="5-10"> 5–10 years</label><br><label><input type="checkbox" name="experience" value="10+"> 10+ years</label></fieldset>
+      <fieldset><legend>Rating</legend><label><input type="radio" name="rating" value="3"> 3+ stars</label><br><label><input type="radio" name="rating" value="4"> 4+ stars</label><br><label><input type="radio" name="rating" value="4.5"> 4.5+ stars</label></fieldset>
+      <fieldset><legend>Availability</legend><label><input type="radio" name="availability" value="today"> Today</label><br><label><input type="radio" name="availability" value="tomorrow"> Tomorrow</label></fieldset>
+      <button type="reset">Clear Filters</button>
+    </form>
+  </aside>
+  <section>
+    <h2>Available Doctors</h2>
+    <div id="doctors-list"><p class="state">Loading doctors…</p></div>
+    <nav aria-label="Pagination" hidden></nav>
+  </section>
+</div>
+
+</main>
+<footer id="contact">
+  <hr>
+  <h2>MediBook</h2>
+  <p>Better Healthcare. A Healthier You.</p>
+  <h3>Quick Links</h3>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="find-doctor.html">Find a Doctor</a></li>
+    <li><a href="manage.html">Manage Doctors</a></li>
+    <li><a href="login-register.html">Login / Register</a></li>
+  </ul>
+  <h3>Contact Us</h3>
+  <p>123 Health Street, Alexandria, Egypt</p>
+  <p>+20 123 456 7890</p>
+  <p>info@medibook.com</p>
+  <small>© 2026 MediBook. All rights reserved.</small>
+</footer>
+</body>
+</html>

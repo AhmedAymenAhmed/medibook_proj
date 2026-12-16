@@ -1,0 +1,45 @@
+/* MediBook — dark theme: same layout, swapped tokens (landing_dark_reference.png) */
+
+:root {
+  --bg: #1c1f26;
+  --surface: #252a33;
+  --card: #2a2f38;
+  --ink: #ffffff;
+  --text: #e6e8ec;
+  --muted: #aab2bf;
+  --primary: #f59e0b;
+  --on-primary: #1c1f26;
+  --accent: #f59e0b;
+  --line: #363c47;
+  --foot: #1c1f26;
+  --on-foot: #d8dce3;
+  --shadow: 0 8px 28px rgba(0,0,0,.35);
+  --logo: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 36'%3E%3Cpath d='M20 34 3 17C-1 12 1 4 8 2c5-1 9 1 12 5 3-4 7-6 12-5 7 2 9 10 5 15z' fill='%23f59e0b'/%3E%3Cpath d='M6 18h8l3-6 5 12 3-6h9' fill='none' stroke='%231c1f26' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --header-bg: rgba(28,31,38,.78);
+  --hero-a: #23272f;
+  --hero-b: #343a44;
+  --eyebrow: #f59e0b;
+  --cta-bg: linear-gradient(100deg,#2f343d 0%,#4a4f58 100%);
+  --cta-heart: #f59e0b;
+  --cta-btn: #f59e0b;
+  --cta-btn-ink: #1c1f26;
+}
+
+#hero>img,#hero::before {
+  filter: brightness(.62) saturate(.85)
+}
+
+#hero>p:last-of-type a:last-child::before {
+  color: var(--primary)
+}
+
+footer {
+  border-top: 1px solid var(--line)
+}
+
+/* home-dark.html has a dev note and a "— Dark Theme" title suffix; the hero heading text is
+replaced by landing.css : :before/::after in both themes, so the suffix never shows */
+
+main>p:first-child {
+  display: none
+}

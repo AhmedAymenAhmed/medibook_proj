@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Register | MediBook</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/auth.css">
+  <script src="../Javascript/main.js" defer></script>
+</head>
+<body>
+
+<main>
+
+<section>
+  <img src="../assets/medical/medical_team.jpg" alt="Medical team at a hospital" width="600">
+  <h1>Healthcare Made Simple</h1>
+  <p>Book appointments, find trusted doctors, and take care of your health with MediBook.</p>
+  <ul><li>Trusted Doctors</li><li>Easy Booking</li><li>Better Health</li></ul>
+</section>
+<section>
+  <h1>Account Access</h1>
+  <h2>Login</h2>
+  <form action="index.html" method="get">
+    <label>Email Address <input type="email" name="email" autocomplete="email" required></label><br>
+    <label>Password <input type="password" name="password" autocomplete="current-password" required></label><br>
+    <label><input type="checkbox" name="remember"> Remember Me</label>
+    <p><a href="#">Forgot Password?</a></p>
+    <button type="submit">Login</button>
+  </form>
+  <h2>Register</h2>
+  <form action="index.html" method="get">
+    <label>Full Name <input type="text" name="fullname" autocomplete="name" required></label><br>
+    <label>Email Address <input type="email" name="register_email" autocomplete="email" required></label><br>
+    <label>Phone Number <input type="tel" name="phone" autocomplete="tel"></label><br>
+    <label>Password <input type="password" name="register_password" autocomplete="new-password" required></label><br>
+    <label>Confirm Password <input type="password" name="confirm_password" autocomplete="new-password" required></label><br>
+    <label><input type="checkbox" name="terms" required> I agree to the Terms and Conditions</label><br>
+    <button type="submit">Create Account</button>
+  </form>
+  <p>Social sign-in placeholders: Google | Apple</p>
+</section>
+
+</main>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | MediBook</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/landing.css">
+  <script src="../Javascript/main.js" defer></script>
+  <script src="../Javascript/pages.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>MediBook</h1>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a> |
+    <a href="find-doctor.html">Find a Doctor</a> |
+    <a href="index.html#specialties">Specialties</a> |
+    <a href="index.html#about">About Us</a> |
+    <a href="index.html#contact">Contact</a> |
+    <a href="login-register.html">Login / Sign Up</a>
+  </nav>
+  <hr>
+</header>
+<main>
+
+<section id="hero">
+  <h2>Your Health, Our Priority</h2>
+  <p>Find trusted doctors, explore medical specialties, and book your next appointment with ease.</p>
+  <img src="../assets/medical/landing_hero.jpg" alt="Doctor in a modern hospital" width="600">
+  <p><a href="find-doctor.html">Find a Doctor</a> | <a href="#about">Learn More</a></p>
+</section>
+<section aria-label="Doctor search">
+  <h2>Find the Right Doctor</h2>
+  <form action="find-doctor.html" method="get">
+    <label>Doctor name <input type="search" name="doctor" placeholder="Search by doctor name"></label>
+    <label>Specialty
+      <select name="specialty">
+        <option>Any specialty</option><option>Cardiology</option><option>Dentistry</option>
+        <option>Dermatology</option><option>Pediatrics</option><option>Orthopedics</option>
+      </select>
+    </label>
+    <label>Location <input type="text" name="location" placeholder="City or area"></label>
+    <button type="submit">Search</button>
+  </form>
+</section>
+<section id="about">
+  <h2>About MediBook</h2>
+  <img src="../assets/medical/about_consultation.jpg" alt="Doctor consulting a patient" width="420">
+  <p>MediBook connects you with healthcare professionals and makes booking appointments simple, fast, and convenient.</p>
+  <ul><li>Easy Appointment Booking</li><li>Trusted and Verified Doctors</li><li>Multiple Specialties</li></ul>
+</section>
+<section id="specialties">
+  <h2>Explore Medical Specialties</h2>
+  <ul>
+    <li>Cardiology</li><li>Dentistry</li><li>Dermatology</li><li>Pediatrics</li>
+    <li>Orthopedics</li><li>Neurology</li><li>Ophthalmology</li><li>Internal Medicine</li>
+  </ul>
+</section>
+<section id="top-doctors">
+  <h2>Meet Our Top Doctors</h2>
+  <div id="top-doctors-list"><p class="state">Loading doctors…</p></div>
+  <a class="all" href="find-doctor.html">View All Doctors</a>
+</section>
+<section>
+  <h2>Comprehensive Healthcare Services</h2>
+  <ul><li>Online Booking</li><li>Expert Doctors</li><li>Telemedicine</li><li>Health Records</li><li>24/7 Support</li><li>Secure and Private</li></ul>
+</section>
+<section>
+  <h2>Why Choose MediBook?</h2>
+  <img src="../assets/medical/hospital_equipment.jpg" alt="Modern medical equipment" width="420">
+  <p>We are dedicated to providing accessible healthcare services with a focus on comfort and well-being.</p>
+  <ul><li>Easy and Fast Booking</li><li>Qualified Doctors</li><li>Patient Support</li></ul>
+</section>
+<section>
+  <h2>Frequently Asked Questions</h2>
+  <details><summary>How can I book an appointment?</summary><p>Find a doctor, open the profile, select an available date and time, then confirm your appointment.</p></details>
+  <details><summary>Can I cancel my appointment?</summary><p>Yes. Open My Appointments and use the cancellation option for an eligible booking.</p></details>
+  <details><summary>How do I find a specialist?</summary><p>Use the specialty filter on the Find a Doctor page.</p></details>
+  <details><summary>Is my information secure?</summary><p>MediBook is designed to handle patient information carefully.</p></details>
+</section>
+<section>
+  <h2>What Our Patients Say</h2>
+  <blockquote>“MediBook made it so easy to book my appointment. Highly recommended.” — Sarah Ahmed</blockquote>
+  <blockquote>“Excellent service and very professional doctors.” — Mohamed Ali</blockquote>
+  <blockquote>“A great platform for healthcare. Simple, fast and reliable.” — Fatma Hassan</blockquote>
+</section>
+<section>
+  <h2>Your Health Journey Starts Here</h2>
+  <p>Book your appointment today and take the first step towards a healthier life.</p>
+  <a href="find-doctor.html">Book Your Appointment</a>
+</section>
+
+</main>
+<footer id="contact">
+  <hr>
+  <h2>MediBook</h2>
+  <p>Better Healthcare. A Healthier You.</p>
+  <h3>Quick Links</h3>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="find-doctor.html">Find a Doctor</a></li>
+    <li><a href="manage.html">Manage Doctors</a></li>
+    <li><a href="login-register.html">Login / Register</a></li>
+  </ul>
+  <h3>Contact Us</h3>
+  <p>123 Health Street, Alexandria, Egypt</p>
+  <p>+20 123 456 7890</p>
+  <p>info@medibook.com</p>
+  <small>© 2026 MediBook. All rights reserved.</small>
+</footer>
+</body>
+</html>

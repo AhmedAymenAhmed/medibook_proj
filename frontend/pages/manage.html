@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Doctors | MediBook</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/manage.css">
+  <script src="../Javascript/main.js" defer></script>
+  <script src="../Javascript/pages.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>MediBook</h1>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a> |
+    <a href="find-doctor.html">Find a Doctor</a> |
+    <a href="index.html#specialties">Specialties</a> |
+    <a href="index.html#about">About Us</a> |
+    <a href="index.html#contact">Contact</a> |
+    <a href="login-register.html">Login / Sign Up</a>
+  </nav>
+  <hr>
+</header>
+<main>
+
+<h2>Manage Doctors</h2>
+<p>Add, edit or remove the doctors shown across MediBook. Changes are saved in the database.</p>
+
+<section>
+  <h2 id="form-title">Add a New Doctor</h2>
+  <form id="doctor-form" novalidate>
+    <label>Full name <input type="text" name="name" placeholder="Dr. Full Name" required></label>
+    <label>Specialty <input type="text" name="specialty" placeholder="e.g. Cardiologist" required></label>
+    <label>Years of experience <input type="number" name="exp" min="0" max="70" required></label>
+    <label>Consultation fee <input type="text" name="fee" placeholder="e.g. 350 EGP" required></label>
+    <label>Rating (0–5) <input type="number" name="rating" min="0" max="5" step="0.1" value="4.8"></label>
+    <label>Location <input type="text" name="location" value="Alexandria, Egypt"></label>
+    <label>Gender
+      <select name="gender"><option value="male">Male</option><option value="female">Female</option></select>
+    </label>
+    <div class="photo-row">
+      <label>Photo
+        <select name="photo">
+          <option>doctor_profile_ahmed.jpg</option>
+          <option>doctor_ahmed.jpg</option>
+          <option>doctor_sara.jpg</option>
+          <option>doctor_karim.jpg</option>
+          <option>doctor_nada.jpg</option>
+          <option>doctor_mohamed.jpg</option>
+          <option>doctor_hala.jpg</option>
+        </select>
+      </label>
+      <img id="photo-preview" alt="Selected photo preview">
+    </div>
+    <fieldset>
+      <legend>Availability</legend>
+      <label><input type="checkbox" name="availability" value="today" checked> Today</label>
+      <label><input type="checkbox" name="availability" value="tomorrow" checked> Tomorrow</label>
+    </fieldset>
+    <div class="form-actions">
+      <button type="submit" id="save-btn">Add Doctor</button>
+      <button type="button" id="cancel-btn" hidden>Cancel Edit</button>
+      <span id="form-message" role="status"></span>
+    </div>
+  </form>
+</section>
+
+<section>
+  <h2>All Doctors</h2>
+  <div class="table-wrap">
+    <table id="doctors-table">
+      <thead><tr><th>Photo</th><th>Name</th><th>Specialty</th><th>Experience</th><th>Fee</th><th>Rating</th><th>Actions</th></tr></thead>
+      <tbody><tr><td colspan="7">Loading…</td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+<footer id="contact">
+  <hr>
+  <h2>MediBook</h2>
+  <p>Better Healthcare. A Healthier You.</p>
+  <h3>Quick Links</h3>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="find-doctor.html">Find a Doctor</a></li>
+    <li><a href="manage.html">Manage Doctors</a></li>
+    <li><a href="login-register.html">Login / Register</a></li>
+  </ul>
+  <h3>Contact Us</h3>
+  <p>123 Health Street, Alexandria, Egypt</p>
+  <p>+20 123 456 7890</p>
+  <p>info@medibook.com</p>
+  <small>© 2026 MediBook. All rights reserved.</small>
+</footer>
+</body>
+</html>

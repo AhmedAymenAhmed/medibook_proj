@@ -1,0 +1,421 @@
+/* My Appointments — dark sidebar dashboard (reference: appointments_reference.png).
+The original HTML has no classes, so the shared header is restyled into the sidebar: 
+body becomes a 2-column grid, header spans both rows on the left. */
+
+body {
+  display: grid;
+  grid-template-columns: 250px 1fr
+}
+
+/* header = dark sidebar */
+
+header {
+  grid-row: 1;
+  flex-direction: column;
+  align-items: stretch;
+  height: auto;
+  padding: 28px 18px 24px;
+  background: linear-gradient(180deg,#0d4a6b 0%,#0a3c58 100%)
+}
+
+header h1 {
+  color: #fff;
+  font-size: 24px;
+  padding: 0 10px
+}
+
+nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 4px;
+  padding: 26px 0 0;
+  font-size: 0
+}
+
+header nav a,header nav a:last-child {
+  position: static;
+  transform: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: #cfe3ee;
+  font-size: 15px;
+  font-weight: 500
+}
+
+header nav a:not(:last-child):hover {
+  background: rgba(255,255,255,.1);
+  color: #fff
+}
+
+header nav a::before {
+  font-size: 16px
+}
+
+header nav a:nth-of-type(1)::before {
+  content: "\1F3E0"
+}
+
+header nav a:nth-of-type(2)::before {
+  content: "\1FA7A"
+}
+
+header nav a:nth-of-type(3)::before {
+  content: "\2B50"
+}
+
+header nav a:nth-of-type(4)::before {
+  content: "\2139\FE0F"
+}
+
+header nav a:nth-of-type(5)::before {
+  content: "\2709\FE0F"
+}
+
+header nav a:last-child {
+  color: #ffc9c9
+}
+
+header nav a:last-child::before {
+  content: "\1F512"
+}
+
+/* this page has no link in the nav, so add the active pill as a non-link item */
+
+nav::before {
+  content: "\1F4C5   My Appointments";
+  order: -1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 4px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: rgba(255,255,255,.14);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600
+}
+
+/* promo card pinned to the bottom of the sidebar, like the reference */
+
+header::after {
+  content: "Your Health,\A Our Priority";
+  white-space: pre;
+  margin-top: auto;
+  padding: 22px 18px;
+  border-radius: 16px;
+  background: rgba(56,189,238,.16);
+  color: #fff;
+  font: 600 17px/1.45 var(--sans);
+  text-align: center
+}
+
+/* main content column */
+
+main {
+  grid-column: 2;
+  max-width: none;
+  margin: 0;
+  padding: 36px 44px 64px
+}
+
+main>h2 {
+  font: 800 30px var(--sans)
+}
+
+main>h2::before {
+  content: "\1F4C5  "
+}
+
+main>h2+p {
+  margin: 6px 0 26px;
+  font-size: 16px;
+  color: var(--muted)
+}
+
+section {
+  margin-bottom: 26px;
+  padding: 26px 30px;
+  border-radius: var(--r);
+  background: var(--surface);
+  box-shadow: var(--shadow)
+}
+
+section>h2 {
+  font: 700 22px var(--sans);
+  margin-bottom: 18px
+}
+
+main>section:nth-of-type(2)>h2::before {
+  content: "\1F4C5  ";
+  color: var(--primary)
+}
+
+main>section:nth-of-type(3)>h2::before {
+  content: "\1F552  ";
+  color: var(--primary)
+}
+
+main>section:nth-of-type(1) {
+  padding: 0;
+  background: none;
+  box-shadow: none
+}
+
+main>section:nth-of-type(1)>h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0)
+}
+
+main>section:nth-of-type(1) ul {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px
+}
+
+main>section:nth-of-type(1) li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 130px;
+  padding: 0 30px;
+  border-radius: var(--r);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  font-size: 20px;
+  color: var(--ink)
+}
+
+main>section:nth-of-type(1) li::before {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 56px;
+  height: 56px;
+  margin-right: 16px;
+  border-radius: 50%;
+  font-size: 24px;
+  background: #e0f2f9
+}
+
+main>section:nth-of-type(1) li:nth-child(1) {
+  border-left: 6px solid var(--accent)
+}
+
+main>section:nth-of-type(1) li:nth-child(1)::before {
+  content: "\1F4C5"
+}
+
+main>section:nth-of-type(1) li:nth-child(2) {
+  border-left: 6px solid var(--warn)
+}
+
+main>section:nth-of-type(1) li:nth-child(2)::before {
+  content: "\1F551";
+  background: #fdf1e3
+}
+
+main>section:nth-of-type(1) li:nth-child(3) {
+  border-left: 6px solid var(--success)
+}
+
+main>section:nth-of-type(1) li:nth-child(3)::before {
+  content: "\2714";
+  background: #e3f6e8;
+  color: var(--success)
+}
+
+article {
+  display: grid;
+  grid-template-columns: 105px 1fr auto;
+  grid-template-rows: auto auto auto;
+  column-gap: 24px;
+  align-items: center;
+  padding: 18px 0;
+  border-top: 1px solid var(--line)
+}
+
+article img {
+  grid-row: 1/span 3;
+  width: 105px;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 12px
+}
+
+article h3 {
+  font: 700 19px var(--sans)
+}
+
+article p {
+  color: var(--muted)
+}
+
+article p:nth-of-type(2) {
+  justify-self: start;
+  padding: 3px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  background: #dff5e6;
+  color: var(--success)
+}
+
+article:nth-of-type(2) p:nth-of-type(2) {
+  background: #ffecd9;
+  color: var(--warn)
+}
+
+article a {
+  grid-column: 3;
+  grid-row: 1/span 3;
+  display: none
+}
+
+article a:nth-of-type(1),article a:nth-of-type(2),article a:nth-of-type(3) {
+  display: block;
+  grid-column: 3;
+  width: 150px;
+  padding: 8px 0;
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 14px;
+  margin: 2px 0
+}
+
+article a:nth-of-type(1) {
+  grid-row: 1
+}
+
+article a:nth-of-type(2) {
+  grid-row: 2
+}
+
+article a:nth-of-type(3) {
+  grid-row: 3;
+  color: var(--danger);
+  border-color: #f5c2c2;
+  background: #fff5f5
+}
+
+article {
+  font-size: 0
+}
+
+article>* {
+  font-size: 16px
+}
+
+table {
+  width: 100%;
+  border: 0;
+  border-collapse: collapse;
+  font-size: 15px
+}
+
+th,td {
+  border: 0
+}
+
+th {
+  padding: 14px 12px;
+  background: var(--card);
+  text-align: left;
+  color: var(--ink);
+  font-weight: 600
+}
+
+th:first-child {
+  border-radius: 10px 0 0 10px
+}
+
+th:last-child {
+  border-radius: 0 10px 10px 0
+}
+
+td {
+  padding: 16px 12px;
+  border-bottom: 1px solid var(--line)
+}
+
+td:nth-child(5) {
+  font-weight: 600;
+  color: var(--primary)
+}
+
+td:nth-child(6) a {
+  display: inline-block;
+  padding: 7px 16px;
+  border: 1px solid var(--primary);
+  border-radius: 999px;
+  font-size: 14px;
+  white-space: nowrap
+}
+
+footer {
+  grid-column: 1/-1
+}
+
+@media (max-width:900px) {
+
+  body {
+    grid-template-columns: 1fr
+  }
+
+  header {
+    min-height: auto;
+    grid-row: auto
+  }
+
+  main {
+    grid-column: 1
+  }
+
+  nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px
+  }
+
+  header::after {
+    margin-top: 18px
+  }
+
+  main>section:nth-of-type(1) ul {
+    grid-template-columns: 1fr
+  }
+
+  article {
+    grid-template-columns: 80px 1fr
+  }
+
+  article a {
+    grid-column: 2!important;
+    grid-row: auto!important;
+    width: auto!important
+  }
+
+  table {
+    display: block;
+    overflow-x: auto
+  }
+
+}
+
+
+.empty-msg {
+  padding: 18px 0;
+  color: var(--muted)
+}
